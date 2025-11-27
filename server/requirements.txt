@@ -1,0 +1,21 @@
+# core
+colorlog
+pathvalidate
+pydantic
+pyyaml
+pynput
+
+# stt
+vosk
+sounddevice
+azure-cognitiveservices-speech
+
+# tts
+mutagen
+elevenlabs
+
+# llm
+openai
+google-generativeai
+anthropic
+mistralai
